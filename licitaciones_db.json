@@ -159199,8 +159199,8 @@
     "tipo_licitacion": "OBRA",
     "estado_fase": "ADJUDICADO",
     "objeto": "Obra de emergencia por inundación en el túnel de Sagarbide entre los Pks 73/187 y 73/742 de la línea Bilbao-Donostia",
-    "fecha_publicacion": "Pendiente",
-    "fecha_pub_iso": "",
+    "fecha_publicacion": "24/04/2026",
+    "fecha_pub_iso": "2026-04-24",
     "fecha_adjudicacion": "16/04/2026",
     "fecha_iso": "2026-04-16",
     "entidad": "Euskal Trenbide Sarea",
@@ -291416,6 +291416,794 @@
       {
         "nombre": "2026SIDI0027_Resolucion adjudicación.pdf",
         "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6573774&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "204577c2e3b26d068c61d851483da9f5",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso729776/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Obra de reforma de la estación Unibertsitatea Eibar (Gipuzkoa)",
+    "fecha_publicacion": "17/07/2026",
+    "fecha_pub_iso": "2026-07-17",
+    "fecha_adjudicacion": "26/11/2026",
+    "fecha_iso": "2026-11-26",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20028089",
+    "presupuesto_base": 7606370.39,
+    "importe_adjudicacion": 7214177.54,
+    "ganador": "Ute Altuna Y Uria - Iza (Unibertsitatea)",
+    "es_ute": true,
+    "baja_pct": 5.16,
+    "rivales": [
+      "Construcciones Amenabar Sa",
+      "Ferrovial Construcción, S.A.",
+      "Moyua-Cycasa P20028089",
+      "Tecsa, Empresa Constructora, S.A.",
+      "Ute Altuna Y Uria - Iza (Unibertsitatea)",
+      "Ute Comsa-Jaizubia Eibar"
+    ],
+    "num_licitadores": 6,
+    "documentos": [
+      {
+        "nombre": "11_28089_RESOLUCIÓN APROBACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048204&R01HNoPortal=true"
+      },
+      {
+        "nombre": "03_28089_CARÁTULA_V2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6096042&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048246&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_28089_MEMORIA JUSTIFICATIVA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048184&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28089_PCAP_Anexo control calidad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048196&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28089_PCAP_Anexo Experiencia.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048197&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28089_PCAP_Anexo Garantía.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048202&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28089_PCAP_Anexo Igualdad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048205&R01HNoPortal=true"
+      },
+      {
+        "nombre": "06_28089_PROYECTO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048203&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28089_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6048190&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_28089_ACTA SOBRE A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6226957&R01HNoPortal=true"
+      },
+      {
+        "nombre": "20_28089_ACTA SOBRE C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6226969&R01HNoPortal=true"
+      },
+      {
+        "nombre": "22_28089_ACTA SOBRE B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6345236&R01HNoPortal=true"
+      },
+      {
+        "nombre": "25_28089_RESOLUCIÓN_MEJOR OFERTA (PROPUESTA DE ADJUDICACIÓN).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6454093&R01HNoPortal=true"
+      },
+      {
+        "nombre": "14_28089_ACTA ACLARACIONES AL PLIEGO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6096038&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_28089_INFORME VALORACIÓN TÉCNICA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6345240&R01HNoPortal=true"
+      },
+      {
+        "nombre": "27_28089_RESOLUCIÓN_ADJUDICACIÓN.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6580113&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "5ea864327dffcb9b611bb7224a0458ca",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751716/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Modificaciones en el enclavamiento de Zumaia y CTC para la integración de las nuevas cocheras",
+    "fecha_publicacion": "Pendiente",
+    "fecha_pub_iso": "",
+    "fecha_adjudicacion": "19/11/2026",
+    "fecha_iso": "2026-11-19",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20028344",
+    "presupuesto_base": 360000.0,
+    "importe_adjudicacion": 357313.72,
+    "ganador": "Siemens Rail Automation S.A.U.",
+    "es_ute": false,
+    "baja_pct": 0.75,
+    "rivales": [
+      "Siemens Rail Automation S.A.U."
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "11_28344_RESOLUCIÓN APROBACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392824&R01HNoPortal=true"
+      },
+      {
+        "nombre": "03_28344_CARÁTULA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392818&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392827&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_28344_MEMORIA JUSTIFICATIVA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392816&R01HNoPortal=true"
+      },
+      {
+        "nombre": "07_28344_ANEXO_1_.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392821&R01HNoPortal=true"
+      },
+      {
+        "nombre": "10_28344_INFORME JURÍDICO INICIO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392822&R01HNoPortal=true"
+      },
+      {
+        "nombre": "12_28344_INVITACIÓN.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392825&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_28344_PPTP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392820&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28344_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392819&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_28344_ACTA SOBRE A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6448998&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_28344_ACTA SOBRE B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6449002&R01HNoPortal=true"
+      },
+      {
+        "nombre": "25_28344_RESOLUCIÓN_MEJOR OFERTA (PROPUESTA DE ADJUDICACIÓN).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6502845&R01HNoPortal=true"
+      },
+      {
+        "nombre": "27_28344_RESOLUCIÓN_ADJUDICACIÓN.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6580083&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "afe7fd3f08ff63ca7d089a5191a7bed4",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso733178/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Obras de rehabilitación del colector de saneamiento Urumea: Polígono Ibarluze (Fase 2: Zikuñaga Bailara en Hernani)",
+    "fecha_publicacion": "30/07/2026",
+    "fecha_pub_iso": "2026-07-30",
+    "fecha_adjudicacion": "27/11/2026",
+    "fecha_iso": "2026-11-27",
+    "entidad": "Agasa",
+    "expediente": "OB.26.04",
+    "presupuesto_base": 375438.94,
+    "importe_adjudicacion": 230894.95,
+    "ganador": "Aquatec Soluciones Medioambientales, S A",
+    "es_ute": false,
+    "baja_pct": 38.5,
+    "rivales": [
+      "Alsertrans Sl",
+      "Ansareo, Obras, Construcciones Y Conservación, S.A.",
+      "Aquatec Soluciones Medioambientales, S A",
+      "Fcc Aqualia S A",
+      "Insituform Technologies Iberica S A",
+      "Licuas Sa"
+    ],
+    "num_licitadores": 6,
+    "documentos": [
+      {
+        "nombre": "Certificado Vicesecretaria AGASA (Acuerdo 5º CA240726) 26.07.24.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092955&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Obras PRIH Colector Urumea Ibarluze F2 (Carátula) 26.07.24.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092891&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Obras PRIH Colector Urumea Ibarluze F2 (Carátula) 26.07.24_EU.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092900&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092905&R01HNoPortal=true"
+      },
+      {
+        "nombre": "CA-260724.05  Licitación obras PRIH Colector Urumea Ibarluze-Fase 2 (Inf. LCSP).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6093384&R01HNoPortal=true"
+      },
+      {
+        "nombre": "NOTA enlace proyecto.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092915&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Obras PRIH Colector Urumea Ibarluze F2 26.07.24.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092938&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Obras PRIH Colector Urumea Ibarluze F2 26.07.24_EU.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6092948&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ACTA APERTURA SOBRE 1 (Obras rehab colector SA Urumea pol Ibarluze) 26.09.15.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6241113&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ACTA APERTURA SOBRE 2 (Obras rehab colector SA Urumea pol Ibarluze) 26.09.17.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6317885&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.10.02 ACTA APERTURA SOBRE 3 (Obras PRIH colector SA Pol Ibarluze).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6349488&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.10.01 IVT Obras PRIH Colector Urumea Ibarluze Fase 2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6577998&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.11.02 IPA Selección mejor oferta CE (obras PRIH Pol Ibarluze HE F2).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6577997&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.11.27 REDG (Adjudicación obras Pol Ibarluze HE F2).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6577996&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "694a43781d6e14790b07eeb5714dd29a",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso390534/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "FINALIZADO",
+    "objeto": "Obra de ejecución del ascensor para la conexión de la estación de Easo (calle Salud) con la calle San Roke",
+    "fecha_publicacion": "10/03/2023",
+    "fecha_pub_iso": "2023-03-10",
+    "fecha_adjudicacion": "22/06/2023",
+    "fecha_iso": "2023-06-22",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20024058",
+    "presupuesto_base": 2184364.08,
+    "importe_adjudicacion": 2180604.18,
+    "ganador": "Altuna Y Uria-Acciona-Iza",
+    "es_ute": false,
+    "baja_pct": 0.17,
+    "rivales": [
+      "Altuna Y Uria-Acciona-Iza",
+      "Ute Zubieder-Mariezcurrena"
+    ],
+    "num_licitadores": 2,
+    "documentos": [
+      {
+        "nombre": "12_24058_RESOLUCIÓN INICIO TRAMITACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202824&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_24058_CARÁTULA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202811&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202827&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_24058_MEMORIA JUSTIFICATIVA_sin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2203153&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_24058_PCAP_Anexo control calidad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202817&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_24058_PCAP_Anexo igualdad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202818&R01HNoPortal=true"
+      },
+      {
+        "nombre": "06_24058_ENLACE PROYECTO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202821&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_24058_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2202814&R01HNoPortal=true"
+      },
+      {
+        "nombre": "24_24058_RESOLUCIÓN_Propuesta ADJ_UTE AyU-ACCIONA-IZA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2450826&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26_24058_RESOLUCIÓN_Adjudicación_UTE AYU-ACCIONA-IZA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2517316&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "7a974afa9e8fb28aa02fa490ea6b22f5",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso743511/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Servicio de detección y eliminación de filtraciones mediante la rehabilitación interior de infraestructuras (arquetas y conducciones) en el área transfronteriza de la red de saneamiento de aguas residuales de Servicios de Txingudi-Txingudiko Zerbitzuak, S.A. Fase 1: definición de las obras.",
+    "fecha_publicacion": "23/09/2026",
+    "fecha_pub_iso": "2026-09-23",
+    "fecha_adjudicacion": "20/11/2026",
+    "fecha_iso": "2026-11-20",
+    "entidad": "Txinzer",
+    "expediente": "2026SERV011",
+    "presupuesto_base": 99510.0,
+    "importe_adjudicacion": 98300.0,
+    "ganador": "Aquatec Soluciones Medioambientales, S A",
+    "es_ute": false,
+    "baja_pct": 1.22,
+    "rivales": [
+      "Aquatec Soluciones Medioambientales, S A"
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "DEUC.xml",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6288470&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-1-Memoria justificativa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6292965&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6288468&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-3-PPT.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6288467&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-2-PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6288466&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-4- Acta apertura AE UNO y DOS.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6352437&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-6- Acta apertura AE TRES, clasificación, propuesta y requerimiento.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6394479&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-6- Acta apertura AE TRES, clasificación, propuesta y requerimiento.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6393390&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026SERV011 ESTUDIO ELIMINACIÓN FILTRACIONES-URAMUGA-8-Resolución Adjudicación.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6579940&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "b152f4d50c8614456952ed14eb44d00a",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso743209/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Contratación de los Seguros privados para el Ayuntamiento de Legazpi.",
+    "fecha_publicacion": "23/09/2026",
+    "fecha_pub_iso": "2026-09-23",
+    "fecha_adjudicacion": "30/11/2026",
+    "fecha_iso": "2026-11-30",
+    "entidad": "Ayuntamiento De Legazpi",
+    "expediente": "1058/2026",
+    "presupuesto_base": 220000.0,
+    "importe_adjudicacion": 65971.5,
+    "ganador": "Axa Seguros Generales Sociedad Anonima De Seguros Y Reaseguros",
+    "es_ute": false,
+    "baja_pct": 70.01,
+    "rivales": [
+      "Allianz Compañia De Seguros Y Reaseguros Sa",
+      "Aurora Vida, S.A. De Seguros Y Reaseguros",
+      "Axa Seguros Generales Sociedad Anonima De Seguros Y Reaseguros",
+      "Ayax Specialty Sl",
+      "Caja De Seguros Reunidos Compania De Seguros Y Reaseguros Sa",
+      "Hermandad Nacional De Arquitectos, Arquitectos Tecnicos Y Quimicos Mutualidad De Prevision Social",
+      "Liberty Mutual Insurance Europe Suc. En España",
+      "Mapfre Espana Compania De Seguros Y Reaseguros Sa",
+      "Mapfre Vida Sociedad Anonima De Seguros Y Reaseguros Sobre La Vida Humana",
+      "Occident Gco Sociedad Anonima De Seguros Y Reaseguros",
+      "Surne Mutua De Seguros Y Reaseguros A Prima Fija",
+      "Wr Berkley Europe Ag Sucursal En España",
+      "Zurich Insurance Europe Ag, Sucursal En España"
+    ],
+    "num_licitadores": 13,
+    "documentos": [
+      {
+        "nombre": "Aprobación del expediente.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253676&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Insuficiencia de medios.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253680&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Memoria justificativa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253679&R01HNoPortal=true"
+      },
+      {
+        "nombre": "LOTE 2 DAÑOS  PLIEGO TECNICO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253691&R01HNoPortal=true"
+      },
+      {
+        "nombre": "LOTE 2_DAÑOS PLIEGO TECNICO_eus.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253692&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PLIEGO TECNICO LOTE III VIDA Y ACCIDENTES.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253693&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PLIEGO TECNICO LOTE III VIDA Y ACCIDENTES_eus.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253694&R01HNoPortal=true"
+      },
+      {
+        "nombre": "_ANEXO LOTE I Siniestralidad RC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253696&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Anexo Lote III-Aseguratuen zerrenda jaiotze datarekin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253697&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Anexo Lote III-Siniestralidad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253698&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ANEXO LOTE II-LISTADO DE EDIFICIOS MUNICIPALES 1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253700&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ANEXO LOTE II-LISTADO DE EDIFICIOS MUNICIPALES 2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253701&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ANEXO LOTE II-SINIESTRALIDAD AYUNTAMIENTO DE LEGAZPI.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253702&R01HNoPortal=true"
+      },
+      {
+        "nombre": "LOTE I RC PLIEGO TECNICO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253685&R01HNoPortal=true"
+      },
+      {
+        "nombre": "LOTE I RC PLIEGO TECNICO_eus.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253687&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PLIEGO ADMINISTRATIVO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253682&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PLIEGO ADMINISTRATIVO_eus.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6253684&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6304131&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6309050&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 3.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6330549&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 4.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6334076&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 5.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6343558&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 6.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6344629&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 7.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373652&R01HNoPortal=true"
+      },
+      {
+        "nombre": "OHARRA 8.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6389218&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio mahaiaren akta 1 .pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6423450&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio mahaiaren akta 2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6452538&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio mahaiaren akta 3 .pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6504362&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Informe_Intervencion sobre ofertas anormales.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6504369&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Adjudicación lote 1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6580157&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Adjudicación Lote 2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6580168&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Adjudicación lote 3.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6580185&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "418d419fd2c1cb2b2fa06b1b56d03c27",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744483/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Servicio para la redacción de los Proyectos de Instalaciones ferroviarias de la estación de Deba",
+    "fecha_publicacion": "01/10/2026",
+    "fecha_pub_iso": "2026-10-01",
+    "fecha_adjudicacion": "26/11/2026",
+    "fecha_iso": "2026-11-26",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20028302",
+    "presupuesto_base": 80000.0,
+    "importe_adjudicacion": 36000.0,
+    "ganador": "Systra S.A.",
+    "es_ute": false,
+    "baja_pct": 55.0,
+    "rivales": [
+      "Caf Turnkey & Engineering, S.L.",
+      "Systra S.A."
+    ],
+    "num_licitadores": 2,
+    "documentos": [
+      {
+        "nombre": "11_28302_RESOLUCIÓN APROBACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313750&R01HNoPortal=true"
+      },
+      {
+        "nombre": "03_28302_CARÁTULA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310586&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310590&R01HNoPortal=true"
+      },
+      {
+        "nombre": "02_28302_INFORME INSUFICIENCIA MEDIOS_sin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310585&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_28302_MEMORIA JUSTIFICATIVA_sin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310582&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28302_PCAP_Anexo igualdad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310588&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_28302_PPTP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310589&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28302_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6310587&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_28302_ACTA SOBRE A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6415178&R01HNoPortal=true"
+      },
+      {
+        "nombre": "20_28302_ACTA SOBRE C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6415179&R01HNoPortal=true"
+      },
+      {
+        "nombre": "22_28302_ACTA SOBRE B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6504258&R01HNoPortal=true"
+      },
+      {
+        "nombre": "25_28302_RESOLUCIÓN_MEJOR OFERTA (PROPUESTA DE ADJUDICACIÓN).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6548989&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_28302_INFORME VALORACIÓN TÉCNICA L1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6504251&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_28302_INFORME VALORACIÓN TÉCNICA L2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6504252&R01HNoPortal=true"
+      },
+      {
+        "nombre": "27_28302_RESOLUCIÓN_ADJUDICACIÓN.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6580156&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "fea50793ec98ea320f97db75461e87ad",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753147/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Asistencia Técnica para la ejecución de las actuaciones expropiatorias para la obtención de bienes y derechos afectados por la ejecución del Proyecto de Vía Ciclista-Peatonal (Tramo 01 014F) paralela a la N-638 entre Amute (PK 1,4) y la rotonda Kosta (PK 2,3) de Hondarribia",
+    "fecha_publicacion": "28/10/2026",
+    "fecha_pub_iso": "2026-10-28",
+    "fecha_adjudicacion": "24/11/2026",
+    "fecha_iso": "2026-11-24",
+    "entidad": "Diputación Foral De Gipuzkoa",
+    "expediente": "2026094CO310",
+    "presupuesto_base": 34500.0,
+    "importe_adjudicacion": 33500.0,
+    "ganador": "Estudios Y Valoraciones Urbanísticas Y Agrícolas Aymat S.L.",
+    "es_ute": false,
+    "baja_pct": 2.9,
+    "rivales": [
+      "Estudios Y Valoraciones Urbanísticas Y Agrícolas Aymat S.L."
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "EB-ML-OT-2026-0110.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408411&R01HNoPortal=true"
+      },
+      {
+        "nombre": "InformeNecesidad_bidegorriaeropuertozuz_eu_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408418&R01HNoPortal=true"
+      },
+      {
+        "nombre": "GAO-BOG 202.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408513&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Planoak-Planos.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6412352&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PliegTécbidegaeroportu_euconinscripcion_AMC_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408456&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP.doc",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408457&R01HNoPortal=true"
+      },
+      {
+        "nombre": "AKAP.docx",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408458&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026094CO310_Sobreunico(1)_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6497227&R01HNoPortal=true"
+      },
+      {
+        "nombre": "EB-ML-OT-2026-0123.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6577895&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "ff2367191f17245a920d9a69097c0e49",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso733165/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Servicio de redacción del proyecto de sectorización y rehabilitación de redes de abasteciemiento",
+    "fecha_publicacion": "07/08/2026",
+    "fecha_pub_iso": "2026-08-07",
+    "fecha_adjudicacion": "26/11/2026",
+    "fecha_iso": "2026-11-26",
+    "entidad": "Agasa",
+    "expediente": "SE.26.08",
+    "presupuesto_base": 155821.6,
+    "importe_adjudicacion": 124657.28,
+    "ganador": "Fulcrum, Planificación, Análisis Y Proyecto, S.A.",
+    "es_ute": false,
+    "baja_pct": 20.0,
+    "rivales": [
+      "Enigest Sl",
+      "Fulcrum, Planificación, Análisis Y Proyecto, S.A.",
+      "Ingenieria Dhr Slp",
+      "Salaberria Ingenieritza S.L.P.",
+      "Sestra Ingeniería Y Arquitectura, S.L."
+    ],
+    "num_licitadores": 5,
+    "documentos": [
+      {
+        "nombre": "Certificado Vicesecretaria AGASA (Acuerdo 11º CA240726) 26.07.24.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6093184&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Servicio redacción Proyecto sectorización red AB (Carátula) 26.06.12.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091798&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Servicio redacción Proyecto sectorización red AB (Carátula) 26.06.12_EU.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091799&R01HNoPortal=true"
+      },
+      {
+        "nombre": "CA-260724.11     Nueva licitación redacción proyecto sectorización red AB (PCAP-DEUC).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091848&R01HNoPortal=true"
+      },
+      {
+        "nombre": "CA-260724.11     Inf. expte. LCSP (Nueva licitación redacción Proyecto sectorización red AB).docx",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091908&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PPT Servicio redacción Proyecto sectorizacion red AB 26.07.24.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091801&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PPT Servicio redacción Proyecto sectorizacion red AB 26.06.12_EU.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091803&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Servicio redacción Proyecto sectorización red AB 26.07.24.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091809&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Servicio redacción Proyecto sectorización red AB 26.07.24_EU.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6091811&R01HNoPortal=true"
+      },
+      {
+        "nombre": "NOTA consulta empresa (serv redac Proy sector red AB) 26.09.16.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6243069&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ACTA APERTURA SOBRE 1 (Serv redac Proy sectorización redes AB) 26.09.28.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6329717&R01HNoPortal=true"
+      },
+      {
+        "nombre": "ACTA APERTURA SOBRE 2 (Servicio redaccion Proy sect sist AB) 26.10.06.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392656&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.10.22 ACTA APERTURA SOBRE 3 (Servicios redacción proyecto sector redes AB).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6575867&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.10.21 IVT Redacción Proyecto sectorizacion red AB.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6392659&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.10.02 Informe CE Exclusión oferta (servicio redacción Proy sectorización redes AB).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6329745&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.10.28 IPA Selección mejor oferta CE (servicio redacción Proy sect redes AB).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6577834&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.11.26 REDG (Adjudicación serv redacción Proyecto sect red AB).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6577833&R01HNoPortal=true"
       }
     ]
   }
