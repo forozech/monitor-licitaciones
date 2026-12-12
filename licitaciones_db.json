@@ -280565,8 +280565,8 @@
     "tipo_licitacion": "SERV",
     "estado_fase": "ADJUDICADO",
     "objeto": "Servicios de revisión, actualización y redacción de documentos de explotación y seguridad de la Presa, Embalse de Añarbe y Dique del Collado, para su adaptación a las normas técnicas de seguridad para las presas y sus embalses",
-    "fecha_publicacion": "Pendiente",
-    "fecha_pub_iso": "",
+    "fecha_publicacion": "09/11/2026",
+    "fecha_pub_iso": "2026-11-09",
     "fecha_adjudicacion": "06/11/2026",
     "fecha_iso": "2026-11-06",
     "entidad": "Agasa",
@@ -297243,6 +297243,435 @@
       {
         "nombre": "Notificación adjudicación.pdf",
         "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=2019335&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "20fd8979eff4ea85ec74658c717d62d3",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso761496/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Trabajos de repoblación en los rodales 48, 49, 50, 51, 53, 62, 70 y 71 en el Monte de Utilidad Pública (MUP) nº 1.072.1 Esolamakil perteneciente a la Diputación Foral de Gipuzkoa",
+    "fecha_publicacion": "10/11/2026",
+    "fecha_pub_iso": "2026-11-10",
+    "fecha_adjudicacion": "11/12/2026",
+    "fecha_iso": "2026-12-11",
+    "entidad": "Diputación Foral De Gipuzkoa",
+    "expediente": "ASA03-2026",
+    "presupuesto_base": 79403.64,
+    "importe_adjudicacion": 62260.0,
+    "ganador": "Arci Forest, S.L.",
+    "es_ute": false,
+    "baja_pct": 21.59,
+    "rivales": [
+      "Arci Forest, S.L.",
+      "Berdabio Basogintza, S.L.",
+      "Bravo Lopez, Raul",
+      "Imanol Mendilanak, S.L.",
+      "Intilur Forestal S.L",
+      "Plantaciones Ortegal Sl",
+      "Raúl González Maldonado",
+      "Surugarbi S.L."
+    ],
+    "num_licitadores": 8,
+    "documentos": [
+      {
+        "nombre": "7. Landaketa Esolamakil_FA_aprob_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6470939&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2. Landaketa Esolamakil_MemServ_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6471052&R01HNoPortal=true"
+      },
+      {
+        "nombre": "1. Landaketa Esolamakil_PPT_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6471047&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6471387&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Repoblación Esolamakil artxibo bakarraren irekiera akta sinatuta guztiak.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6591710&R01HNoPortal=true"
+      },
+      {
+        "nombre": "artxiboen irekiera deialdia.docx",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6564510&R01HNoPortal=true"
+      },
+      {
+        "nombre": "11. Landaketa Esolamakil_OF Adjudicacion ARCI_signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6619095&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "517365ec8e70dc9801f69d920cd2ef74",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744655/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Obra de señalizacion de un nuevo desdoblamiento en Deba",
+    "fecha_publicacion": "01/10/2026",
+    "fecha_pub_iso": "2026-10-01",
+    "fecha_adjudicacion": "10/12/2026",
+    "fecha_iso": "2026-12-10",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20028314",
+    "presupuesto_base": 2438925.14,
+    "importe_adjudicacion": 2426486.54,
+    "ganador": "Siemens Rail Automation S.A.U.",
+    "es_ute": false,
+    "baja_pct": 0.51,
+    "rivales": [
+      "Siemens Rail Automation S.A.U."
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "11_28314_RESOLUCIÓN APROBACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313941&R01HNoPortal=true"
+      },
+      {
+        "nombre": "03_28314_CARÁTULA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313933&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313944&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_28314_MEMORIA JUSTIFICATIVA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313932&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28314_PCAP_Anexo Igualdad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313937&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Presupuesto abierto.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6332790&R01HNoPortal=true"
+      },
+      {
+        "nombre": "06_28314_PROYECTO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313940&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_28314_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6313934&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_28314_ACTA APERTURA SOBRE A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410358&R01HNoPortal=true"
+      },
+      {
+        "nombre": "20_28314_ACTA APERTURA SOBRE C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410359&R01HNoPortal=true"
+      },
+      {
+        "nombre": "22_28314_ACTA APERTURA SOBRE B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6434595&R01HNoPortal=true"
+      },
+      {
+        "nombre": "25_28314_RESOLUCIÓN_MEJOR OFERTA (PROPUESTA DE ADJUDICACIÓN).pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6548975&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_28314_INFORME VALORACIÓN TÉCNICA_sin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6434598&R01HNoPortal=true"
+      },
+      {
+        "nombre": "27_28314_RESOLUCIÓN_ADJUDICACIÓN.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6617217&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "aaab9522b2a3d3ff4d00bf36743f510c",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762113/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Contratación, mediante procedimiento abierto, de la póliza de seguro privado de responsabilidad civil para Centro Kursaal - Kursaal Elkargunea S.A",
+    "fecha_publicacion": "12/11/2026",
+    "fecha_pub_iso": "2026-11-12",
+    "fecha_adjudicacion": "11/12/2026",
+    "fecha_iso": "2026-12-11",
+    "entidad": "Centro Kursaal S.A.",
+    "expediente": "KU-G 11/2026",
+    "presupuesto_base": 30000.0,
+    "importe_adjudicacion": 9964.18,
+    "ganador": "Axa Seguros Generales Sociedad Anonima De Seguros Y Reaseguros",
+    "es_ute": false,
+    "baja_pct": 66.79,
+    "rivales": [
+      "Axa Seguros Generales Sociedad Anonima De Seguros Y Reaseguros",
+      "Ayax Specialty Sl"
+    ],
+    "num_licitadores": 2,
+    "documentos": [
+      {
+        "nombre": "Resolución aprobación expediente.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6484114&R01HNoPortal=true"
+      },
+      {
+        "nombre": "CARÁTULA Seguro RC - RV_04.11.2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6480226&R01HNoPortal=true"
+      },
+      {
+        "nombre": "espd-request.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6480229&R01HNoPortal=true"
+      },
+      {
+        "nombre": "informe expediente de contratación.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6480233&R01HNoPortal=true"
+      },
+      {
+        "nombre": "espd-request.xml",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6480232&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PPT RESPONSABILIDAD CIVIL v2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6480234&R01HNoPortal=true"
+      },
+      {
+        "nombre": "PCAP Seguro RC - RV_ 04.11.2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6480235&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Acta apertura sobre n 1 seguro RC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6618766&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Acta apertura sobre n 2 seguro RC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6618773&R01HNoPortal=true"
+      },
+      {
+        "nombre": "KURSAAL-Resolución de adjudicación seguro responsabilidad civil_rv10122026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6618764&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "56014bf4263cbc0e1d9ed00b9a953cb2",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753140/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Contratación del servicio de organización y gestión del Parque Infantil de Navidad",
+    "fecha_publicacion": "27/10/2026",
+    "fecha_pub_iso": "2026-10-27",
+    "fecha_adjudicacion": "11/12/2026",
+    "fecha_iso": "2026-12-11",
+    "entidad": "Ayuntamiento De Tolosa",
+    "expediente": "2026SASI0011",
+    "presupuesto_base": 47910.12,
+    "importe_adjudicacion": 37600.0,
+    "ganador": "Sport Century 21 Deporte Y Ocio S L",
+    "es_ute": false,
+    "baja_pct": 21.52,
+    "rivales": [
+      "Bizikidetu, S.L.",
+      "Ibai Irisarri Y Otro Cb",
+      "Kulturmagic S.L.",
+      "Servicios Globales Araba, S.L.",
+      "Sport Century 21 Deporte Y Ocio S L"
+    ],
+    "num_licitadores": 5,
+    "documentos": [
+      {
+        "nombre": "7-Dekretua_sinatuta.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408415&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Anexo II.docx",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408422&R01HNoPortal=true"
+      },
+      {
+        "nombre": "3-PPT.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408405&R01HNoPortal=true"
+      },
+      {
+        "nombre": "5-PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6408414&R01HNoPortal=true"
+      },
+      {
+        "nombre": "9-akta gutunazal bakarra.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6497086&R01HNoPortal=true"
+      },
+      {
+        "nombre": "13-acta mejor oferta.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562065&R01HNoPortal=true"
+      },
+      {
+        "nombre": "17-acta propu adjudicación.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6613400&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontsultari_erantzuna.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6439936&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Zerkausia_planoa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6439940&R01HNoPortal=true"
+      },
+      {
+        "nombre": "18-Dekretua_adjudikazioa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6618433&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "1abde859e7c82c676d664b7202d2c437",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso750770/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "FAMILIAOLA: Oferta de servicios para fomentar la transmisión del euskera en el ámbito familiar",
+    "fecha_publicacion": "16/10/2026",
+    "fecha_pub_iso": "2026-10-16",
+    "fecha_adjudicacion": "11/12/2026",
+    "fecha_iso": "2026-12-11",
+    "entidad": "Ayuntamiento De Irun",
+    "expediente": "2026ZAUN0068",
+    "presupuesto_base": 41851.84,
+    "importe_adjudicacion": 41851.84,
+    "ganador": "Hezten-Aisialdi Euskaltzalea",
+    "es_ute": false,
+    "baja_pct": 0.0,
+    "rivales": [
+      "Hezten-Aisialdi Euskaltzalea"
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "Alkatearen ebazpena 2026-10-16_Resolución de Alcaldía de 16-10-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373618&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.xml",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373665&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Memoria.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373614&R01HNoPortal=true"
+      },
+      {
+        "nombre": "I. Eranskina_Proposamen eredua- Anexo I_Modelo de proposición.doc",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373785&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Txosten ekonomikoa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373612&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Preskripzio Teknikoen Plegua.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373610&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Klausula Administratibo Berezien Plegua-Pliego de Cláusulas Administrativas Particulares.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6373616&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026ZAUN0068 2026-11-19 10-22-59.mp4",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6548912&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio Mahaiaren ziurtagiria 2026-11-19-Certificado de Mesa de Contratación de 19-11-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6617242&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio Mahaiaren ziurtagiria 2026-11-05-Certificado de Mesa de Contratación de 05-11-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6617246&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Txosten teknikoa-Informe técnico.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6617261&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Alkatearen ebazpena 2026-12-11_Resolución de Alcaldía de 11-12-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6617260&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "a36d68b9dfa8883c7cf479efb6256e97",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764574/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "FORMALIZADO",
+    "objeto": "LOTE 2 - Especialidad Formativa: docencia para impartir formación cualificante correspondiente al curso de Certificado de Profesionalidad de nivel 1 “Operaciones Básicas de Cocina” (HOTR0108)",
+    "fecha_publicacion": "Pendiente",
+    "fecha_pub_iso": "",
+    "fecha_adjudicacion": "25/11/2026",
+    "fecha_iso": "2026-11-25",
+    "entidad": "Agencia De Desarrollo Del Bidasoa, S.A.",
+    "expediente": "2024CONTR001.9",
+    "presupuesto_base": 14700.0,
+    "importe_adjudicacion": 42.0,
+    "ganador": "Martín Ovide Massigoge",
+    "es_ute": false,
+    "baja_pct": 99.71,
+    "rivales": [
+      "Martín Ovide Massigoge"
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "1. 2024CONTR001.9_ COCINA Anexo-VIII_Solicitud-presupuesto.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6516826&R01HNoPortal=true"
+      },
+      {
+        "nombre": "3. 2024CONTR001.9_ COC Informe y Propuesta de Adjudicacion.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6567859&R01HNoPortal=true"
+      },
+      {
+        "nombre": "5. 2024CONTR001.9_ COCINA Resolucion-Directora.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6567860&R01HNoPortal=true"
+      },
+      {
+        "nombre": "6. 2024CONTR001.9_ COCINA Anexo-X_Contrato signed.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroContratoPorIdFichero?idFichero=560450&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "c137969c4578097c25fef4493fa7bfa5",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764464/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "FORMALIZADO",
+    "objeto": "LOTE 7 Operaciones básicas de restaurante y bar (HOTR0208)",
+    "fecha_publicacion": "Pendiente",
+    "fecha_pub_iso": "",
+    "fecha_adjudicacion": "03/12/2026",
+    "fecha_iso": "2026-12-03",
+    "entidad": "Agencia De Desarrollo Del Bidasoa, S.A.",
+    "expediente": "2024CONTR001.8",
+    "presupuesto_base": 12180.0,
+    "importe_adjudicacion": 11310.0,
+    "ganador": "Inmaculada Dominguez Velasco",
+    "es_ute": false,
+    "baja_pct": 7.14,
+    "rivales": [
+      "Inmaculada Dominguez Velasco",
+      "Martín Ovide Massigoge"
+    ],
+    "num_licitadores": 2,
+    "documentos": [
+      {
+        "nombre": "1. 2024CONTR001.8_OBRB Anexo-VIII_Solicitud-presupuesto.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6516225&R01HNoPortal=true"
+      },
+      {
+        "nombre": "CORRECCIÓN DE ERRORES Nº1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6516574&R01HNoPortal=true"
+      },
+      {
+        "nombre": "32024C~1.PDF",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6591997&R01HNoPortal=true"
+      },
+      {
+        "nombre": "5. 2024CONTR001.8_OBRB Resolucion-Directora.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6592004&R01HNoPortal=true"
+      },
+      {
+        "nombre": "62024C~2.PDF",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroContratoPorIdFichero?idFichero=559888&R01HNoPortal=true"
       }
     ]
   }
