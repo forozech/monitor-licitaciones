@@ -297674,5 +297674,89 @@
         "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroContratoPorIdFichero?idFichero=559888&R01HNoPortal=true"
       }
     ]
+  },
+  {
+    "id": "adaf6da83ff3402d845aa14cb38ba477",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753122/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "FORMALIZADO",
+    "objeto": "Contratación de un Patrocinio publicitario vinculado a la MARATÓN DE SAN SEBASTIÁN.",
+    "fecha_publicacion": "Pendiente",
+    "fecha_pub_iso": "",
+    "fecha_adjudicacion": "10/12/2026",
+    "fecha_iso": "2026-12-10",
+    "entidad": "Patronato Municipal De Deportes De Donostia/San Sebastián",
+    "expediente": "36/2026",
+    "presupuesto_base": 19000.0,
+    "importe_adjudicacion": 19000.0,
+    "ganador": "Donosti Eventos-Rpm-Racing Prueb Dep Ute",
+    "es_ute": true,
+    "baja_pct": 0.0,
+    "rivales": [
+      "Donosti Eventos-Rpm-Racing Prueb Dep Ute"
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "6.- Espedientearen onarpena.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410461&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410535&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.xml",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410536&R01HNoPortal=true"
+      },
+      {
+        "nombre": "1.0.- Informe necesidad castellano.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410433&R01HNoPortal=true"
+      },
+      {
+        "nombre": "1.1.- Informe necesidad euskara.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410434&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2.0.- Memoria económica castellano.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410435&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2.1.- Memoria económica euskara.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410436&R01HNoPortal=true"
+      },
+      {
+        "nombre": "3.0.- Pliego técnico castellano.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410437&R01HNoPortal=true"
+      },
+      {
+        "nombre": "3.1.- Pliego técnico euskara.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410456&R01HNoPortal=true"
+      },
+      {
+        "nombre": "4.- BAZA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6410458&R01HNoPortal=true"
+      },
+      {
+        "nombre": "11.- 1. artxiboa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6452379&R01HNoPortal=true"
+      },
+      {
+        "nombre": "12.- 2. artxiboa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6452380&R01HNoPortal=true"
+      },
+      {
+        "nombre": "17.- Esleipen txostena.signed-1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6569131&R01HNoPortal=true"
+      },
+      {
+        "nombre": "14.- Rectificación de error.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6487193&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26.- Esleipena.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6615736&R01HNoPortal=true"
+      }
+    ]
   }
 ]
