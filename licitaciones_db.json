@@ -298306,5 +298306,133 @@
         "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6624796&R01HNoPortal=true"
       }
     ]
+  },
+  {
+    "id": "5f62d772d568c3d500ebf3bf58e95e48",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744880/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Servicio de atención diurna y nocturna a personas en situación de exclusión en el municipio de Tolosa.",
+    "fecha_publicacion": "08/10/2026",
+    "fecha_pub_iso": "2026-10-08",
+    "fecha_adjudicacion": "10/12/2026",
+    "fecha_iso": "2026-12-10",
+    "entidad": "Ayuntamiento De Tolosa",
+    "expediente": "2026SABI0011",
+    "presupuesto_base": 1198102.27,
+    "importe_adjudicacion": 1126215.88,
+    "ganador": "Peñascal, S. Coop.",
+    "es_ute": false,
+    "baja_pct": 6.0,
+    "rivales": [
+      "Peñascal, S. Coop."
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "8-Akordioa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6340291&R01HNoPortal=true"
+      },
+      {
+        "nombre": "modelo DEUC.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6317972&R01HNoPortal=true"
+      },
+      {
+        "nombre": "3-memoria economica.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6317983&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2-PPTP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6317930&R01HNoPortal=true"
+      },
+      {
+        "nombre": "4-PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6317931&R01HNoPortal=true"
+      },
+      {
+        "nombre": "11-acta sobre B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6436788&R01HNoPortal=true"
+      },
+      {
+        "nombre": "13-acta sobre C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6548982&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19-acta propu adjudicación.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6582434&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21-Ebazpena_JGL.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6627681&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "834cdf171a93c60a4d5b2c2807bca65c",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753303/es_doc/index.html",
+    "tipo_licitacion": "SERV",
+    "estado_fase": "ADJUDICADO",
+    "objeto": "Suministro y transporte de comidas preparadas a la Escuela Infantil Municipal para los cursos 2026/27 a 2027/28",
+    "fecha_publicacion": "27/10/2026",
+    "fecha_pub_iso": "2026-10-27",
+    "fecha_adjudicacion": "14/12/2026",
+    "fecha_iso": "2026-12-14",
+    "entidad": "Ayuntamiento De Irun",
+    "expediente": "2026ZAUN0063",
+    "presupuesto_base": 69688.72,
+    "importe_adjudicacion": 69688.72,
+    "ganador": "Comercial Aibak Trs, S.L.",
+    "es_ute": false,
+    "baja_pct": 0.0,
+    "rivales": [
+      "Comercial Aibak Trs, S.L."
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "Alkatearen ebazpena 2026-10-26_Resolución de Alcaldía de 26-10-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6409714&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.xml",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6409791&R01HNoPortal=true"
+      },
+      {
+        "nombre": "I Eranskina Proposamen eredua-Anexo I Modelo de proposición.doc",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6409805&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Txosten ekonomikoa-Informe económico.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6409732&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Preskripzio Teknikoen Plegua-Pliego de Prescripciones Técnicas.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6409733&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Klausula Administratibo Berezien Plegua-Pliego de Cláusulas Administrativas Particulares.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6409738&R01HNoPortal=true"
+      },
+      {
+        "nombre": "2026ZAUN0063 2026-11-19 10-31-50.mp4",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6548937&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio Mahaia 2026-11-12_Mesa de Contratación 12-11-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6627554&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Kontratazio Mahaia 2026-11-19_Mesa de Contratación 19-11-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6627561&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Txosten Teknikoa - Informe Técnico.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6627497&R01HNoPortal=true"
+      },
+      {
+        "nombre": "Alkatearen ebazpena 2026-12-14_Resolución de Alcaldía de 14-12-2026.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6627484&R01HNoPortal=true"
+      }
+    ]
   }
 ]
