@@ -302763,5 +302763,260 @@
         "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6683564&R01HNoPortal=true"
       }
     ]
+  },
+  {
+    "id": "22cc4c335291b890f0d1ec19d4713530",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso326964/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "FINALIZADO",
+    "objeto": "Obra de la nueva estación de Usurbil",
+    "fecha_publicacion": "02/08/2022",
+    "fecha_pub_iso": "2022-08-02",
+    "fecha_adjudicacion": "01/12/2022",
+    "fecha_iso": "2022-12-01",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20023373",
+    "presupuesto_base": 8065062.97,
+    "importe_adjudicacion": 7504134.83,
+    "ganador": "Cycasa, Canteras Y Construcciones, S.A.",
+    "es_ute": false,
+    "baja_pct": 6.96,
+    "rivales": [
+      "Campezo Obras Y Servicios S.A.",
+      "Construcciones Murias, S.A. - Joca Ingeniería Y Construcciones, S.A.",
+      "Cycasa, Canteras Y Construcciones, S.A.",
+      "Ferrovial Construcción, S.A.",
+      "Ute Amenabar-Comsa",
+      "Ute Mariezcurrena-Altuna Y Uria-Tecsa",
+      "Ute Viuda - Copasa"
+    ],
+    "num_licitadores": 7,
+    "documentos": [
+      {
+        "nombre": "12_23373_RESOLUCIÓN INICIO TRAMITACIÓN.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1427831&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_23373_CARÁTULA_V2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1498411&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1429395&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_23373_MEMORIA JUSTIFICATIVA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1429233&R01HNoPortal=true"
+      },
+      {
+        "nombre": "06_23373_ENLACE PROYECTO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1427830&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_23373_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1427822&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_23373_PCAP_Anexo reutilización.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1427825&R01HNoPortal=true"
+      },
+      {
+        "nombre": "18_23373_ACTA APERTURA A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1632623&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_23373_ACTA APERTURA C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1632627&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_23373_ACTA APERTURA B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1717407&R01HNoPortal=true"
+      },
+      {
+        "nombre": "24_23373_RESOLUCIÓN_Propuesta ADJ_CYCASA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1782291&R01HNoPortal=true"
+      },
+      {
+        "nombre": "14_23373_ACLARACIONES PLIEGOS.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1498414&R01HNoPortal=true"
+      },
+      {
+        "nombre": "14_23373_ACLARACIONES PLIEGOS 2.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1545050&R01HNoPortal=true"
+      },
+      {
+        "nombre": "20_23373_INFORME VALORACIÓN TÉCNICA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1717416&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26_23373_RESOLUCIÓN_Adjudicación_CYCASA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=1861362&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "3d1961bab9f6f21749451701e46799c5",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso524855/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "FINALIZADO",
+    "objeto": "Obra de nueva área de mantenimiento de ETS en Zumaia",
+    "fecha_publicacion": "13/06/2024",
+    "fecha_pub_iso": "2024-06-13",
+    "fecha_adjudicacion": "24/10/2024",
+    "fecha_iso": "2024-10-24",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20025638",
+    "presupuesto_base": 1214574.71,
+    "importe_adjudicacion": 1184210.12,
+    "ganador": "Tecsa, Empresa Constructora, S.A.",
+    "es_ute": false,
+    "baja_pct": 2.5,
+    "rivales": [
+      "Tecsa, Empresa Constructora, S.A."
+    ],
+    "num_licitadores": 1,
+    "documentos": [
+      {
+        "nombre": "12_25638_RESOLUCIÓN APROBACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622921&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_25638_CARÁTULA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622913&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622922&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_25638_MEMORIA JUSTIFICATIVA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622912&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_25638_PCAP_Anexo control calidad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622915&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_25638_PCAP_Anexo igualdad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622916&R01HNoPortal=true"
+      },
+      {
+        "nombre": "06_25638_ENLACE PROYECTO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622918&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_25638_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3622914&R01HNoPortal=true"
+      },
+      {
+        "nombre": "18_25638_ACTA SOBRE A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3855944&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_25638_ACTA SOBRE C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3855947&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_25638_ACTA SOBRE B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3855948&R01HNoPortal=true"
+      },
+      {
+        "nombre": "25_25638_RESOLUCIÓN_Propuesta ADJ_UTE TECSA AMENABAR.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3938815&R01HNoPortal=true"
+      },
+      {
+        "nombre": "20_25638_INFORME VALORACIÓN TÉCNICA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3855963&R01HNoPortal=true"
+      },
+      {
+        "nombre": "27_25638_RESOLUCIÓN_Adjudicación_UTE TECSA AMENABAR.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3990138&R01HNoPortal=true"
+      }
+    ]
+  },
+  {
+    "id": "a10184f8a8ee1f15d84d8e4ac65b8085",
+    "url_ficha": "https://www.contratacion.euskadi.eus:443/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso527941/es_doc/index.html",
+    "tipo_licitacion": "OBRA",
+    "estado_fase": "FINALIZADO",
+    "objeto": "Obra de señalización de la nueva estación de Usurbil",
+    "fecha_publicacion": "27/06/2024",
+    "fecha_pub_iso": "2024-06-27",
+    "fecha_adjudicacion": "26/09/2024",
+    "fecha_iso": "2024-09-26",
+    "entidad": "Euskal Trenbide Sarea",
+    "expediente": "P20025691",
+    "presupuesto_base": 2796910.6,
+    "importe_adjudicacion": 2523093.05,
+    "ganador": "Siemens Rail Automation S A",
+    "es_ute": false,
+    "baja_pct": 9.79,
+    "rivales": [
+      "Gts Transportation Spain Sa",
+      "Siemens Rail Automation S A"
+    ],
+    "num_licitadores": 2,
+    "documentos": [
+      {
+        "nombre": "12_25691_RESOLUCIÓN APROBACIÓN EXPEDIENTE.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3667002&R01HNoPortal=true"
+      },
+      {
+        "nombre": "04_25691_CARÁTULA.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3666996&R01HNoPortal=true"
+      },
+      {
+        "nombre": "DEUC.zip",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3667004&R01HNoPortal=true"
+      },
+      {
+        "nombre": "01_25691_MEMORIA JUSTIFICATIVA_sin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3666993&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_25691_PCAP_Anexo igualdad.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3667000&R01HNoPortal=true"
+      },
+      {
+        "nombre": "06_25691_ENLACE PROYECTO.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3667001&R01HNoPortal=true"
+      },
+      {
+        "nombre": "05_25691_PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3666997&R01HNoPortal=true"
+      },
+      {
+        "nombre": "18_25691_ACTA SOBRE A.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3757101&R01HNoPortal=true"
+      },
+      {
+        "nombre": "19_25691_ACTA SOBRE C.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3757104&R01HNoPortal=true"
+      },
+      {
+        "nombre": "21_25691_ACTA SOBRE B.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3828099&R01HNoPortal=true"
+      },
+      {
+        "nombre": "24_25691_RESOLUCIÓN_Propuesta ADJ_SIEMENS.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3852726&R01HNoPortal=true"
+      },
+      {
+        "nombre": "14_25691_ACTA ACLARACIONES PLIEGO 1.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3673501&R01HNoPortal=true"
+      },
+      {
+        "nombre": "20_25691_INFORME VALORACIÓN TÉCNICA sin.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3828101&R01HNoPortal=true"
+      },
+      {
+        "nombre": "18-1_25691_RESOLUCIÓN_EXCLUSIÓN_GTS.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3757125&R01HNoPortal=true"
+      },
+      {
+        "nombre": "26_25691_RESOLUCIÓN_Adjudicación_SIEMENS.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=3888339&R01HNoPortal=true"
+      }
+    ]
   }
 ]
